@@ -1,3 +1,4 @@
+import React from "react"
 import {
   SiPython,
   SiJavascript,
@@ -11,7 +12,7 @@ import {
 export interface Skill {
   name: string
   level: number
-  icon: JSX.Element
+  icon: React.ReactElement
 }
 
 export interface SkillGroup {
