@@ -41,6 +41,27 @@ export const projects: Project[] = [
       demo: "https://final-bakery-lake.vercel.app/"
     },
     themeColor: "orange"
+  },
+  {
+    id: "VibeRAG",
+    title: "Meal RAG Chat AI",
+    description: "AI-powered cooking assistant sử dụng RAG (Retrieval-Augmented Generation) với FAISS vector search và Google Gemini AI. Tìm kiếm công thức nấu ăn từ 570+ món ăn với AI.",
+    image: "https://placehold.co/600x400/4F46E5/white?text=VibeRAG+AI",
+    badge: {
+      text: "AI Project",
+      color: "bg-purple-600"
+    },
+    technologies: [
+      { name: "Next.js", color: "gray" },
+      { name: "FastAPI", color: "green" },
+      { name: "Python", color: "blue" },
+      { name: "AI/ML", color: "purple" }
+    ],
+    links: {
+      github: "https://github.com/ndhuy05/VibeRAG",
+      demo: "https://github.com/ndhuy05/VibeRAG"
+    },
+    themeColor: "purple"
   }
 ]
 
